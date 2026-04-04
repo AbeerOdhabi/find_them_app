@@ -1,22 +1,39 @@
-# Find Them App
+# Find Them App (AI-Powered Missing Persons System)
 
-**Find Them** is an AI-powered Flutter application designed to help identify and locate missing persons.  
-It uses advanced technologies such as facial recognition, name matching, blood type, and DNA data to assist in the search process.
+Find Them is an AI-powered application designed to help identify and locate missing persons using facial recognition and intelligent data matching.
 
----
+## Overview
+This project combines computer vision and backend APIs to analyze user data and match missing individuals based on facial features and personal attributes.
 
-## 🧠 Technologies Used
+## Key Features
+- Face recognition using DeepFace
+- Data matching (name, blood type, DNA)
+- Backend REST API built with Flask
+- Real-time data processing
+- Mobile application using Flutter
 
-- Flutter & Dart  
-- Python (DeepFace for face recognition)  
-- Flask (REST API)  
-- Ngrok (API tunneling)  
-- Microsoft Azure  
+## AI Pipeline
+1. User uploads image or personal data
+2. System processes input using DeepFace (face recognition)
+3. Extracted features are compared with existing data
+4. Matching results are generated and returned via API
+
+## Tech Stack
+- Python
+- Flask (REST API)
+- DeepFace (Computer Vision)
+- Flutter (Frontend)
+- Ngrok (Local API exposure)
 - Git & GitHub
 
----
+## Use Case
+This system can assist organizations and authorities in identifying missing persons by analyzing facial features and matching them with available data sources.
 
-## 🔒 License
+## Future Improvements
+- Improve model accuracy
+- Integrate database for large-scale data
+- Deploy to cloud infrastructure
+- Enhance UI/UX
 
-This project is fully owned and created by **Abeer Odhabi**.  
-All rights reserved. Unauthorized use, modification, or redistribution of the code or assets is strictly prohibited.
+## Note
+Sensitive data is not included in this repository.
