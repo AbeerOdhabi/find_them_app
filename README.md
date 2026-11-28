@@ -1,39 +1,39 @@
-# Find Them App (AI-Powered Missing Persons System)
+# Find Them — Flutter UI Prototype
 
-Find Them is an AI-powered application designed to help identify and locate missing persons using facial recognition and intelligent data matching.
+Find Them is an early Flutter interface prototype for a missing-person search
+concept. This repository contains UI screens only. It does not include a
+backend, database, face-recognition model, DNA matching, or a deployed search
+service.
 
-## Overview
-This project combines computer vision and backend APIs to analyze user data and match missing individuals based on facial features and personal attributes.
+## Privacy and safety
 
-## Key Features
-- Face recognition using DeepFace
-- Data matching (name, blood type, DNA)
-- Backend REST API built with Flask
-- Real-time data processing
-- Mobile application using Flutter
+- The app does not collect, store, or send personal information or images.
+- Search and submission controls are intentionally disabled.
+- Do not enter real people's names, photos, contact details, identity
+  information, health data, biometric data, or locations.
+- The prototype is not suitable for real missing-person investigations or
+  operational use.
 
-## AI Pipeline
-1. User uploads image or personal data
-2. System processes input using DeepFace (face recognition)
-3. Extracted features are compared with existing data
-4. Matching results are generated and returned via API
+## Current screens
 
-## Tech Stack
-- Python
-- Flask (REST API)
-- DeepFace (Computer Vision)
-- Flutter (Frontend)
-- Ngrok (Local API exposure)
-- Git & GitHub
+- Home screen with navigation to the details and search prototypes.
+- Details screen with a privacy notice and disabled submission.
+- Search screen with a notice that no search service is connected.
 
-## Use Case
-This system can assist organizations and authorities in identifying missing persons by analyzing facial features and matching them with available data sources.
+## Run locally
 
-## Future Improvements
-- Improve model accuracy
-- Integrate database for large-scale data
-- Deploy to cloud infrastructure
-- Enhance UI/UX
+Install Flutter with Dart SDK 3.3 or newer, then run:
 
-## Note
-Sensitive data is not included in this repository.
+```bash
+flutter pub get
+flutter run
+```
+
+Run the widget tests with:
+
+```bash
+flutter test
+```
+
+The tests cover the prototype notices and verify that the details and search
+screens expose no personal-data fields or active submission controls.

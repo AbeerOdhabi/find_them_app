@@ -17,8 +17,14 @@ class HomeScreen extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            const Text(
+              'UI prototype only. No backend is connected. Do not enter real '
+              'personal information.',
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 24),
             HomeButton(
-              iconPath: 'assets/add_icon.png', // لازم تحطين صورة هنا لاحقًا
+              icon: Icons.person_add_alt_1,
               label: 'Add Details',
               onPressed: () {
                 Navigator.push(
@@ -29,7 +35,7 @@ class HomeScreen extends StatelessWidget {
             ),
             const SizedBox(height: 40),
             HomeButton(
-              iconPath: 'assets/search_icon.png', // لازم تحطين صورة هنا لاحقًا
+              icon: Icons.search,
               label: 'Search Details',
               onPressed: () {
                 Navigator.push(
@@ -46,13 +52,13 @@ class HomeScreen extends StatelessWidget {
 }
 
 class HomeButton extends StatelessWidget {
-  final String iconPath;
+  final IconData icon;
   final String label;
   final VoidCallback onPressed;
 
   const HomeButton({
     super.key,
-    required this.iconPath,
+    required this.icon,
     required this.label,
     required this.onPressed,
   });
@@ -72,7 +78,7 @@ class HomeButton extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Image.asset(iconPath, height: 60),
+          Icon(icon, size: 48, color: Colors.white),
           const SizedBox(width: 20),
           Text(
             label,
